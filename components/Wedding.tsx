@@ -170,7 +170,7 @@ function Baraat({ e }: { e: EventItem }) {
           {...reveal(3)}
           className="mt-6 font-display text-lg tracking-[.28em] text-white sm:text-2xl sm:tracking-[.38em]"
         >
-         Sunday 03 january 2027
+         Thursday 31 December 2026
         </motion.p>
 
        
