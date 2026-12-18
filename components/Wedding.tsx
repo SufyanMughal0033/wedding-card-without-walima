@@ -171,6 +171,9 @@ function Baraat({ e }: { e: EventItem }) {
           className="mt-6 font-display text-lg tracking-[.28em] text-white sm:text-2xl sm:tracking-[.38em]"
         >
          Thursday 31 December 2026
+           <p className="mt-3 font-display text-lg tracking-[.2em] text-[#f3d98b]">
+    7:00 PM – 10:00 PM
+  </p>
         </motion.p>
 
        
