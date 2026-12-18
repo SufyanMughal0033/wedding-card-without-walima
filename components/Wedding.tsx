@@ -116,7 +116,11 @@ function Mehndi({ e }: { e: EventItem }) {
       <div>
         <motion.p {...reveal()} className="font-script text-3xl text-[#f3d98b] sm:text-4xl">Chapter One</motion.p>
         <motion.h2 {...reveal(1)} className="foil font-display text-[22vw] italic leading-[.9] md:text-[10rem]">Mehndi</motion.h2>
-        <motion.div {...reveal(2)} className="max-w-md"><Flourish className="mt-4 w-56 !mx-0"/><p className="mt-4 font-display text-2xl tracking-[.25em] sm:text-3xl">Wednesday 30 DECEMBER 2026</p></motion.div>
+        <motion.div {...reveal(2)} className="max-w-md"><Flourish className="mt-4 w-56 !mx-0"/><p className="mt-4 font-display text-2xl tracking-[.25em] sm:text-3xl">Wednesday 30 DECEMBER 2026</p>
+          <p className="mt-3 font-display text-lg tracking-[.2em] text-[#f3d98b]">
+    7:00 PM – 10:00 PM
+  </p>
+        </motion.div>
       </div>
       <motion.div {...reveal(3)}><Location e={e} variant="arch" dark/></motion.div>
     </div></section>);
